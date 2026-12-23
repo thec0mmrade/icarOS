@@ -37,6 +37,18 @@ const directory: Processes = {
     icon: `${ICON_PATH}/chromium.webp`,
     title: "Browser",
   },
+  DialTheOldGods: {
+    Component: dynamic(() => import("components/apps/DialTheOldGods")),
+    backgroundColor: "#000",
+    defaultSize: {
+      height: 600,
+      width: 800,
+    },
+    icon: `${ICON_PATH}/dialtheoldgods.webp`,
+    libs: [`${PROGRAM_FILES_PATH}/DialTheOldGods/index.html`],
+    singleton: true,
+    title: "Dial the Old Gods (Demo)",
+  },
   Emulator: {
     Component: dynamic(() => import("components/apps/Emulator")),
     backgroundColor: "#000",
