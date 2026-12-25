@@ -1,5 +1,5 @@
 DIAL THE OLD GODS
-Pre-release demo, version 0.1.0-demo
+Pre-release demo, version 0.2.0-demo
 
 A keyboard-only game about a 1993 home PC, a 2400 baud modem and the
 boards that answer when you dial. This is an unfinished pre-release:

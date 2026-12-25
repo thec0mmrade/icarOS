@@ -67,6 +67,124 @@ freesound.org, cut, filtered and level-adjusted for the game:
 The modem, the PC speaker and the music are synthesised by the game.
 
 
+PICTURES AND SOUNDS IN DIRGE
+
+The game DIRGE's wall, floor and sprite pictures and its recorded sounds
+are files from two free projects, the pictures repainted into its
+palette, the sounds resampled, trimmed and level-adjusted (the lists are
+tools/dirge/SOURCES.md and assets/sounds/dirge/SOURCES.md in the game's
+source):
+
+Blasphemer (https://github.com/Blasphemer/blasphemer), by the
+contributors to the Blasphemer project, under the BSD 3-clause licence:
+
+  Copyright (c) 2021
+  Contributors to the Blasphemer project.  All rights reserved.
+
+  Redistribution and use in source and binary forms, with or without
+  modification, are permitted provided that the following conditions are
+  met:
+
+    * Redistributions of source code must retain the above copyright
+      notice, this list of conditions and the following disclaimer.
+    * Redistributions in binary form must reproduce the above copyright
+      notice, this list of conditions and the following disclaimer in the
+      documentation and/or other materials provided with the distribution.
+    * Neither the name of the Blasphemer team nor the names of its
+      contributors may be used to endorse or promote products derived from
+      this software without specific prior written permission.
+
+  THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS
+  IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
+  TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+  PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER
+  OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+  EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+  PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+  PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+  LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+  NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+  SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+  For a list of contributors to the Blasphemer project, see the file
+  CREDITS.
+
+  The CREDITS file it names lists the Blasphemer team: G. "Stilgar"
+  Wessner, Jute Gyte, Sodaholic, Springy, Cacowad and many more
+  (CREDITS.md at https://github.com/Blasphemer/blasphemer).
+
+Freedoom (https://freedoom.github.io), by the contributors to the
+Freedoom project, under the BSD 3-clause licence:
+
+  Copyright (c) 2001-2024
+  Contributors to the Freedoom project.  All rights reserved.
+
+  Redistribution and use in source and binary forms, with or without
+  modification, are permitted provided that the following conditions are
+  met:
+
+    * Redistributions of source code must retain the above copyright
+      notice, this list of conditions and the following disclaimer.
+    * Redistributions in binary form must reproduce the above copyright
+      notice, this list of conditions and the following disclaimer in the
+      documentation and/or other materials provided with the distribution.
+    * Neither the name of the Freedoom project nor the names of its
+      contributors may be used to endorse or promote products derived from
+      this software without specific prior written permission.
+
+  THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS
+  IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
+  TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+  PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER
+  OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+  EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+  PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+  PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+  LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+  NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+  SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+  For a list of contributors to the Freedoom project, see the file
+  CREDITS.
+
+  The CREDITS file it names lists the Freedoom project's contributors
+  (CREDITS at https://github.com/freedoom/freedoom).
+
+
+MUSIC IN DIRGE
+
+DIRGE's three pieces of music are Freedoom's (its notice is above), by
+Lola "BlueWorrior" Harvey: "Intrare In Infernum", "The Long Road" and
+"Cautious Progress". They ship as Freedoom's own MIDI files, unchanged;
+as four-channel modules arranged from those files' notes (drafted by
+tools/midi_to_score.gd into content/music/*.score.json in the game's
+source); and as recordings of them (assets/dirge_music/SOURCES.md in the
+game's source) rendered through the FluidR3 GM soundfont:
+
+  FluidR3 GM, Copyright (c) 2000-2002, 2008 Frank Wen; 2008 Toby Smithe.
+  Distributed under the MIT licence, as packaged by Debian and nixpkgs
+  (MuseScore's fluid-soundfont). Only audio rendered with it is shipped.
+
+  Permission is hereby granted, free of charge, to any person obtaining
+  a copy of this software and associated documentation files (the
+  "Software"), to deal in the Software without restriction, including
+  without limitation the rights to use, copy, modify, merge, publish,
+  distribute, sublicense, and/or sell copies of the Software, and to
+  permit persons to whom the Software is furnished to do so, subject to
+  the following conditions:
+
+  The above copyright notice and this permission notice shall be
+  included in all copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+  EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+  MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+  IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+  CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+  TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+  SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
 EVERYTHING ELSE
 
 The boards, their callers, the companies, the products and the people
